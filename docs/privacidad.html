@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacidad · Astrolabio</title>
+<meta name="description" content="Política de privacidad de la app Astrolabio.">
+<link rel="icon" href="img/icono.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@600;700&display=swap" rel="stylesheet">
+<style>
+  :root { --bg:#161618; --panel:#1f1f22; --line:#2e2e33; --text:#edeff5; --muted:#a0a4b0; --gold:#f5c042; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:16px/1.65 Inter, system-ui, sans-serif; }
+  main { max-width:760px; margin:0 auto; padding:40px 16px 64px; }
+  a { color:var(--gold); }
+  header { display:flex; align-items:center; gap:14px; margin-bottom:28px; }
+  header img { width:48px; height:48px; border-radius:12px; }
+  header a { color:var(--text); text-decoration:none; font:700 22px Sora, sans-serif; }
+  h1 { font:700 32px/1.2 Sora, sans-serif; margin:0 0 6px; }
+  h2 { font:600 20px/1.3 Sora, sans-serif; margin:36px 0 10px; color:var(--gold); }
+  .date { color:var(--muted); margin:0 0 24px; }
+  .box { background:var(--panel); border:1px solid var(--line); border-radius:16px; padding:18px 20px; }
+  ul { padding-left:20px; } li { margin:6px 0; }
+  table { width:100%; border-collapse:collapse; font-size:15px; }
+  th, td { text-align:left; vertical-align:top; padding:10px 8px; border-bottom:1px solid var(--line); }
+  th { color:var(--muted); font-weight:500; }
+  .en { margin-top:48px; padding-top:24px; border-top:1px solid var(--line); color:var(--muted); }
+  .en h2 { color:var(--text); }
+  @media (max-width:560px) { h1 { font-size:26px; } th, td { padding:8px 4px; } }
+</style>
+</head>
+<body>
+<main>
+  <header><img src="img/icono.png" alt=""><a href="./">Astrolabio</a></header>
+
+  <h1>Política de privacidad</h1>
+  <p class="date">Última actualización: 16 de diciembre de 2026</p>
+
+  <div class="box">
+    <b>En resumen:</b> Astrolabio no tiene cuentas, publicidad ni analítica. Tu ubicación y tus fotos se
+    usan en el propio móvil. Solo cuando pides algo que necesita internet (un mapa, la previsión de nubes,
+    una búsqueda…) la app envía al servicio correspondiente lo justo para responder.
+  </div>
+
+  <h2>Quién es el responsable</h2>
+  <p>Astrolabio es una app personal y gratuita, desarrollada por un particular. Para cualquier consulta
+  sobre privacidad: <a href="mailto:astrolabio.app.foto@gmail.com">astrolabio.app.foto@gmail.com</a>.</p>
+
+  <h2>Qué se queda en tu móvil</h2>
+  <ul>
+    <li><b>Tu ubicación</b> (GPS o la que escribas a mano): se usa para los cálculos astronómicos, que se
+      hacen en el teléfono. No se guarda en ningún servidor.</li>
+    <li><b>Tus ajustes, lugares, puntos de interés, modelos 3D y planificaciones</b>: se guardan solo en
+      el móvil. Si los exportas o los compartes, tú eliges a quién y por qué medio.</li>
+    <li><b>Constelaciones en tu foto</b>: la foto se lee en el propio teléfono y se analiza allí, con el
+      catálogo de estrellas de la app. No se sube a ningún sitio. Sus datos EXIF (focal, fecha, hora y
+      lugar) solo se usan para ese cálculo y la app no muestra sus coordenadas. La imagen con el dibujo se
+      guarda únicamente donde tú elijas.</li>
+    <li><b>Lo descargado para usar sin conexión</b> (mapas, relieve, fotos de cielo profundo y textos de
+      Wikipedia) se guarda en el almacenamiento de la app.</li>
+    <li><b>Avisos</b> de pasos de la Estación Espacial y de lluvias de meteoros: se calculan y programan en
+      el móvil, sin pasar por ningún servidor.</li>
+  </ul>
+
+  <h2>Qué se envía y a quién</h2>
+  <p>Solo cuando usas una función que lo necesita. Puedes evitar todas estas conexiones con
+  <b>Ajustes › Conexiones › Trabajar sin conexión</b>.</p>
+  <table>
+    <tr><th>Servicio</th><th>Qué recibe</th></tr>
+    <tr><td>Mapas (OpenStreetMap, IGN, Esri, EOX, atlas de contaminación lumínica)</td><td>Las teselas de la zona del mapa que estás mirando.</td></tr>
+    <tr><td>Nubes (Open-Meteo)</td><td>La posición de la chincheta o la tuya, redondeada a unos 1 km; para la capa de nubes, la zona del mapa.</td></tr>
+    <tr><td>Altitudes (Open-Meteo, Copernicus DEM)</td><td>La posición de la chincheta y del objetivo, con unos 10 m de precisión.</td></tr>
+    <tr><td>Relieve (Mapzen Terrain Tiles en AWS)</td><td>Las teselas de unos 50 km alrededor de la chincheta.</td></tr>
+    <tr><td>Búsqueda de lugares (Nominatim, Photon)</td><td>El texto que escribes y tu zona, redondeada a unos 10 km.</td></tr>
+    <tr><td>Puntos de interés (Overpass, OpenStreetMap)</td><td>Solo al guardar un punto: su posición, para traer su contorno y su altura.</td></tr>
+    <tr><td>Estación Espacial (CelesTrak)</td><td>La petición de la órbita, sin ninguna posición.</td></tr>
+    <tr><td>Fotos de cielo profundo (ESA, CDS) y Wikipedia</td><td>El objeto que consultas, sin ninguna posición.</td></tr>
+    <tr><td>Sugerencias (Formularios de Google)</td><td>Solo si envías una: tu mensaje, la versión de la app y el modelo del móvil. No se envía tu correo ni tu ubicación.</td></tr>
+  </table>
+  <p>Como en cualquier conexión a internet, estos servicios reciben además la dirección IP del móvil, y
+  la app se identifica con su nombre, su versión y el correo de contacto. Cada servicio trata esos datos
+  según su propia política de privacidad.</p>
+
+  <h2>Permisos que pide la app</h2>
+  <ul>
+    <li><b>Ubicación</b>: para calcular el cielo desde donde estás. Es opcional: puedes escribir una
+      ubicación a mano.</li>
+    <li><b>Cámara</b>: solo para la realidad aumentada, el Live View de la Polar, el marcado de panorámicas y la calibración de la brújula. La imagen se
+      muestra en pantalla y no se graba ni se envía.</li>
+    <li><b>Notificaciones</b> y arranque del sistema: para los avisos de la Estación Espacial y de las
+      lluvias de meteoros, si los activas.</li>
+    <li><b>Internet</b>: para las funciones de la tabla anterior.</li>
+  </ul>
+  <p>La app no pide acceso a tus contactos, a tu galería completa ni a tus archivos: cuando eliges una
+  foto o un fichero, lo haces con el selector del sistema y la app solo recibe ese elemento.</p>
+
+  <h2>Menores</h2>
+  <p>Astrolabio no recoge datos personales de nadie, tampoco de menores.</p>
+
+  <h2>Cambios</h2>
+  <p>Si esta política cambia, se publicará aquí con su nueva fecha.</p>
+
+  <section class="en" lang="en">
+    <h2>Privacy policy (summary in English)</h2>
+    <p>Astrolabio has no accounts, ads or analytics. Your location and your photos are processed on the
+    phone; «Constellations in your photo» never uploads the picture. Only when you use a feature that needs
+    the internet (maps, cloud forecast, elevation, terrain, place search, points of interest, the ISS orbit,
+    deep-sky photos, Wikipedia, or sending a suggestion) does the app send that service what it needs to
+    answer: the map area you are viewing or a rounded position, the text you search for, or your message
+    with the app version and phone model. Every connection also reveals the device's IP address. All of this
+    can be turned off with Settings › Connections › Work offline. Contact:
+    <a href="mailto:astrolabio.app.foto@gmail.com">astrolabio.app.foto@gmail.com</a>.</p>
+  </section>
+</main>
+</body>
+</html>

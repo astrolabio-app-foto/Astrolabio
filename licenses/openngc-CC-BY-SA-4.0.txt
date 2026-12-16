@@ -1,0 +1,10 @@
+OpenNGC — a license-friendly NGC/IC objects database
+Copyright (c) Mattia Verga
+https://github.com/mattiaverga/OpenNGC
+
+This work is licensed under the Creative Commons Attribution-ShareAlike 4.0
+International License: https://creativecommons.org/licenses/by-sa/4.0/
+
+Astrolabio uses NGC.csv and addendum.csv to build app/src/main/assets/sky/dso.tsv
+(tools/catalog/build_deep_sky.py). That file is an adaptation (selection, merged
+names and distances) and is distributed under the same CC BY-SA 4.0 licence.
