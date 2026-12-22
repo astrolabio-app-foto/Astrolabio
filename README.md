@@ -52,6 +52,13 @@ Astrolabio llegará **muy pronto a Google Play**. Las versiones de prueba se pub
 La [guía completa](https://astrolabio-app-foto.github.io/Astrolabio/guia/) recorre la app herramienta a
 herramienta, con capturas. Es una sola página que también puedes guardar y leer sin conexión.
 
+## Relieve LiDAR
+
+En [`docs/relieve/`](docs/relieve/) están las zonas de **relieve LiDAR** (suelo y edificios a 5 m) que la app
+descarga desde **Ajustes › Relieve LiDAR**: Madrid dentro de la M-30, dentro de la M-40 y la cumbre de la
+Bola del Mundo. También se pueden bajar como paquete (`docs/relieve/paquetes/*.zip`) e importarlas a mano.
+Obra derivada de LiDAR-PNOA-cob3 2022-2025, CC BY 4.0, [scne.es](https://www.scne.es/).
+
 ## Contacto
 
 - Sugerencias y errores: desde la propia app, en **Ajustes › Sugerencias**, o en

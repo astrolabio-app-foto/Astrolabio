@@ -1,5 +1,27 @@
 # Novedades de Astrolabio
 
+## 0.33 (beta) — 22 de diciembre de 2026
+
+- **Relieve LiDAR** (Ajustes): descarga el suelo y los edificios de Madrid (dentro de la M-30 o de la
+  M-40) y de la Bola del Mundo, sacados del LiDAR del IGN. Con él, la búsqueda de alineaciones cuenta los
+  edificios y los árboles que tapan la vista y te pone siempre en la calle.
+
+## 0.32 (beta) — 21 de diciembre de 2026
+
+- **Buscar alineación** (tarjeta Objetivo del planificador): elige un objeto, el Sol o la Luna, las
+  fechas y la luz, y la app te dice **desde dónde y cuándo** verlos detrás del objeto o sobre su cima,
+  contando el relieve. Toca un resultado (en la lista o en el mapa) y la chincheta va allí con su fecha y
+  hora.
+
+## 0.31 (beta) — 21 de diciembre de 2026
+
+- **Vista previa con Sol, Luna y Vía Láctea** a su tamaño real, con la cara real de la Luna, tapados por
+  las montañas y tus puntos. Te dice cuántas Lunas mide tu castillo y desde dónde mediría lo mismo que
+  la Luna.
+- **Moverte desde la vista previa**, un **ojo** para ver el encuadre sin textos, cielo iluminado por la
+  Luna, tarjeta **Altura** con el Sol y la Luna sobre el horizonte y **Abrir en Maps** desde tus
+  planificaciones.
+
 ## 0.30.1 — 15 de diciembre de 2026
 
 - **Instagram** de la app en Ajustes › Sugerencias: [@astrolabio.foto](https://www.instagram.com/astrolabio.foto/).
